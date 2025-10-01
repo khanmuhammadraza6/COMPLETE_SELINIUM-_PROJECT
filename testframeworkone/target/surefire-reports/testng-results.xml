@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="1" ignored="1" total="5" passed="2" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-01T15:53:29 PKT" name="TestSuite" finished-at="2025-10-01T15:54:19 PKT" duration-ms="50688">
+    <groups>
+    </groups>
+    <test started-at="2025-10-01T15:53:29 PKT" name="Submit Order and Validations" finished-at="2025-10-01T15:54:19 PKT" duration-ms="50688">
+      <class name="com.testframeworkone.tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.testframeworkone.tests.SubmitOrderTest@304bb45b]" started-at="2025-10-01T15:53:29 PKT" name="launchApplication" finished-at="2025-10-01T15:53:39 PKT" duration-ms="10888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:com.testframeworkone.tests.SubmitOrderTest@304bb45b]" started-at="2025-10-01T15:53:39 PKT" name="submitOrder" data-provider="orderData" finished-at="2025-10-01T15:53:45 PKT" duration-ms="5097" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Raza@123, product=ZARA COAT 3, email=raza12101@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testframeworkone.tests.SubmitOrderTest@304bb45b]" started-at="2025-10-01T15:53:45 PKT" name="tearDown" finished-at="2025-10-01T15:53:45 PKT" duration-ms="514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testframeworkone.tests.SubmitOrderTest -->
+      <class name="com.testframeworkone.tests.IntentiallyFailTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.testframeworkone.tests.IntentiallyFailTest@68c9d179]" started-at="2025-10-01T15:53:54 PKT" name="launchApplication" finished-at="2025-10-01T15:54:05 PKT" duration-ms="10726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method retried="true" signature="FailingTestExample()[pri:0, instance:com.testframeworkone.tests.IntentiallyFailTest@68c9d179]" started-at="2025-10-01T15:54:05 PKT" name="FailingTestExample" finished-at="2025-10-01T15:54:06 PKT" duration-ms="1268" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Title Mismatch - Intentional Fail expected [ThisTitleWillNeverMatch] but found [Let's Shop]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Title Mismatch - Intentional Fail expected [ThisTitleWillNeverMatch] but found [Let's Shop]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.testframeworkone.tests.IntentiallyFailTest.FailingTestExample(IntentiallyFailTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FailingTestExample -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testframeworkone.tests.IntentiallyFailTest@68c9d179]" started-at="2025-10-01T15:54:06 PKT" name="tearDown" finished-at="2025-10-01T15:54:09 PKT" duration-ms="2179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.testframeworkone.tests.IntentiallyFailTest@68c9d179]" started-at="2025-10-01T15:54:09 PKT" name="launchApplication" finished-at="2025-10-01T15:54:17 PKT" duration-ms="8880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="FailingTestExample()[pri:0, instance:com.testframeworkone.tests.IntentiallyFailTest@68c9d179]" started-at="2025-10-01T15:54:17 PKT" name="FailingTestExample" finished-at="2025-10-01T15:54:18 PKT" duration-ms="983" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Title Mismatch - Intentional Fail expected [ThisTitleWillNeverMatch] but found [Let's Shop]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Title Mismatch - Intentional Fail expected [ThisTitleWillNeverMatch] but found [Let's Shop]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.testframeworkone.tests.IntentiallyFailTest.FailingTestExample(IntentiallyFailTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FailingTestExample -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testframeworkone.tests.IntentiallyFailTest@68c9d179]" started-at="2025-10-01T15:54:19 PKT" name="tearDown" finished-at="2025-10-01T15:54:19 PKT" duration-ms="554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testframeworkone.tests.IntentiallyFailTest -->
+      <class name="com.testframeworkone.tests.ErrorValidationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testframeworkone.tests.ErrorValidationTest@5e7cd6cc]" started-at="2025-10-01T15:53:45 PKT" name="setup" finished-at="2025-10-01T15:53:53 PKT" duration-ms="7952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginErrorValidation()[pri:0, instance:com.testframeworkone.tests.ErrorValidationTest@5e7cd6cc]" started-at="2025-10-01T15:53:53 PKT" name="loginErrorValidation" finished-at="2025-10-01T15:53:54 PKT" duration-ms="897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginErrorValidation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testframeworkone.tests.ErrorValidationTest@5e7cd6cc]" started-at="2025-10-01T15:53:54 PKT" name="teardown" finished-at="2025-10-01T15:53:54 PKT" duration-ms="387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.testframeworkone.tests.ErrorValidationTest -->
+    </test> <!-- Submit Order and Validations -->
+  </suite> <!-- TestSuite -->
+</testng-results>

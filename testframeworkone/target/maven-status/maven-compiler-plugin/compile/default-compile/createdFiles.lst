@@ -1,0 +1,9 @@
+com\testframeworkone\pages\ConfirmationPage.class
+com\testframeworkone\pages\BasePage.class
+com\testframeworkone\pages\CartPage.class
+com\testframeworkone\components\AbstractComponent.class
+com\testframeworkone\pages\CheckoutPage.class
+com\testframeworkone\pages\ProductCatalogue.class
+com\testframeworkone\pages\OrderPage.class
+com\testframeworkone\Resources\ExtentReport.class
+com\testframeworkone\pages\LandingPage.class
