@@ -19,6 +19,7 @@ public class Listeners extends BaseTest implements ITestListener {
     ExtentReports report = new ExtentReport().GetReportObject();
     ExtentTest test;
     ThreadLocal<ExtentTest> threadLocal = new ThreadLocal<ExtentTest>();//Thread safe
+    public WebDriver driver;
 
 
     @Override
